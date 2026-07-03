@@ -1,0 +1,9 @@
+Nursena,Taşköprü,19,55.0,E
+Kübra Nur,Taşköprü,24,59.0,H
+Münise,Taşköprü,46,253,H
+Mehmet,Taşköprü ,49,253,H
+Fatih,Taşköprü,16,25,E
+emre,as,12,120,E
+emre,ayva,12,1000,EVET
+,,,,
+emre,ayvaz,27,250,E
